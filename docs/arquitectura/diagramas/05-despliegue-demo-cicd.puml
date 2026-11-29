@@ -47,7 +47,11 @@ node "Clúster de demo GitOps\n(k3d en el Mac o kind en Actions)" as demo {
 
 node "Equipo del líder (Mac M1)" as mac {
   artifact "Demo local: Docker Compose\ncon las imágenes firmadas de GHCR" as local
-  artifact "Ollama, whisper.cpp y Open WebUI\n(IA real fuera de los contenedores)" as ia
+  artifact "whisper.cpp\n(notas de voz en español)" as stt
+}
+
+node "Nodo de IA (PC con GPU RTX 4050)\nconectado por Tailscale" as nodo {
+  artifact "Ollama: qwen2.5:3b y paraphrase-multilingual\nOpen WebUI: asistente RAG" as ia
 }
 
 devs --> repos : Pull Request
@@ -64,11 +68,12 @@ pol --> app : controla
 app --> ghcr : pull de imágenes
 app --> obs : trazas y métricas
 local --> ghcr : pull de imágenes
-local --> ia : clasifica, vectoriza, transcribe
+local --> stt : transcribe
+local --> ia : clasifica, vectoriza, explica, RAG
 
 legend bottom
   El Dokploy compartido del diplomado no quedó disponible:
-  la demo se hace en el Mac y la evidencia de GitOps
+  la demo se hace en el Mac, con la IA en el nodo con GPU, y la evidencia de GitOps
   se genera en GitHub Actions (kind)
 endlegend
 @enduml

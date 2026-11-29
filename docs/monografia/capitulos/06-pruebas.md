@@ -121,7 +121,7 @@ Tabla: Uso de memoria de los servicios en la demo con IA real
 | Ollama (fuera de Docker) | Unos 2 GB con `qwen2.5:3b` cargado | – |
 Nota: `docker stats` del 24/11/2026. La aplicación completa, sin el asistente ni los modelos, usa menos de 250 MB.
 
-La aplicación es liviana; el costo dominante es el modelo de lenguaje, que corre en hardware existente sin GPU dedicada. Esto confirma la viabilidad de un piloto con un servidor pequeño para la aplicación y un equipo con GPU integrada como nodo de IA.
+La aplicación es liviana; el costo dominante es el modelo de lenguaje, que corre en hardware existente: las mediciones se hicieron en un portátil de 8 GB sin GPU dedicada, y la demo de la sustentación usa un PC de un integrante con una GPU RTX 4050. Esto confirma la viabilidad de un piloto con un servidor pequeño para la aplicación y un equipo con GPU integrada como nodo de IA.
 
 ## 6.9 Conclusiones del capítulo
 
