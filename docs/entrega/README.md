@@ -30,6 +30,7 @@ Fuente de todos los documentos que se entregan. Se escriben aquí en Markdown (v
 | Entrega | Archivo | Estado |
 | --- | --- | --- |
 | Guion del video de instalación y demo | [guion-video.md](guion-video.md) | Listo para grabar |
+| Video del recorrido del sistema (2:17, con subtítulos) y sus 22 capturas | [video en Google Drive](https://drive.google.com/file/d/1x8Xvd2Ns4LulYrJe2G-TBpsos-SnN8IM/view?usp=drivesdk) · [evidencias/recorrido/](evidencias/recorrido) | Hecho (29/11) |
 | Guion de la demo y la sustentación (DOC-04) | [guion-demo.md](guion-demo.md) | Ensayo técnico hecho; falta el ensayo con diapositivas |
 | Diapositivas con la plantilla institucional | (Drive del equipo) | A cargo de María Paula (DOC-13) |
 | Monografía en Word (formato del docente: carta, Arial 12, índices de tablas y figuras) | [../monografia/](../monografia) (`python3 docs/monografia/build.py`) | Monografía generada (ver abajo) |
