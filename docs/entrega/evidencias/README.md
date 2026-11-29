@@ -1,5 +1,7 @@
 # Evidencias de la entrega (24/11/2026)
 
+**Recorrido en video del 29/11/2026** (2:17, con subtítulos, y 22 capturas): [recorrido/](recorrido) · [video en Google Drive](https://drive.google.com/file/d/1x8Xvd2Ns4LulYrJe2G-TBpsos-SnN8IM/view?usp=drivesdk)
+
 Capturas y salidas tomadas con la demo local (imágenes de `main`, IA real) y de las páginas públicas de GitHub. Los usuarios son sintéticos (`*.demo@rednexus.dev`).
 
 | Archivo | Qué muestra |
