@@ -7,7 +7,7 @@ Diagramas del documento (DOC-01), hechos a partir del código de los tres repos.
 ## Cómo editar y regenerar
 
 1. Edita el `.puml` en [diagramas/](diagramas).
-2. Genera la imagen con una de estas opciones (el 24/11/2026 se regeneraron todas con el servidor público de PlantUML):
+2. Genera la imagen con una de estas opciones (el 24/11/2026 se regeneraron todas con el servidor público de PlantUML; el 29/11/2026 se actualizaron el 2, el 3, el 5, el 6 y el 10):
    - **VS Code:** extensión *PlantUML* (jebbs.plantuml), `Alt+D` para la vista previa y *Export Current Diagram* para el PNG.
    - **Sin instalar nada:** pega el contenido en https://www.plantuml.com/plantuml y descarga el PNG.
    - **Terminal** (requiere Java y Graphviz), desde la raíz del repo:
@@ -23,12 +23,12 @@ Diagramas del documento (DOC-01), hechos a partir del código de los tres repos.
 | 2 | C4 nivel 2: contenedores | [02-c4-contenedores.puml](diagramas/02-c4-contenedores.puml) | Construido (incluye whisper.cpp, Open WebUI y observabilidad) |
 | 3 | C4 nivel 3: componentes de la API y el worker | [03-c4-componentes.puml](diagramas/03-c4-componentes.puml) | Construido |
 | 4 | 4+1 vista física: despliegue local (k3d / minikube) | [04-despliegue-local.puml](diagramas/04-despliegue-local.puml) | Construido |
-| 5 | 4+1 vista física: ambiente de demo y CI/CD | [05-despliegue-demo-cicd.puml](diagramas/05-despliegue-demo-cicd.puml) | Construido (PL-01 a PL-09); Dokploy no se usó |
-| 6 | Modelo entidad-relación | [06-modelo-entidad-relacion.puml](diagramas/06-modelo-entidad-relacion.puml) | Construido (migraciones de Prisma) |
+| 5 | 4+1 vista física: ambiente de demo y CI/CD | [05-despliegue-demo-cicd.puml](diagramas/05-despliegue-demo-cicd.puml) | Construido (PL-01 a PL-09); Dokploy no se usó; IA en un nodo con GPU por Tailscale |
+| 6 | Modelo entidad-relación | [06-modelo-entidad-relacion.puml](diagramas/06-modelo-entidad-relacion.puml) | Construido (migraciones de Prisma; incluye PQRS y la fecha de autorización) |
 | 7 | Casos de uso | [07-casos-de-uso.puml](diagramas/07-casos-de-uso.puml) | Construido (incluye nota de voz, asistente, PQRS y mis datos) |
 | 8 | Secuencia: publicar solicitud y emparejar con IA | [08-secuencia-solicitud-emparejamiento.puml](diagramas/08-secuencia-solicitud-emparejamiento.puml) | Construido |
 | 9 | Secuencia: aceptar la ayuda y calificar | [09-secuencia-aceptar-calificar.puml](diagramas/09-secuencia-aceptar-calificar.puml) | Construido |
-| 10 | Actividades: algoritmo de emparejamiento | [10-actividades-emparejamiento.puml](diagramas/10-actividades-emparejamiento.puml) | Construido |
+| 10 | Actividades: algoritmo de emparejamiento | [10-actividades-emparejamiento.puml](diagramas/10-actividades-emparejamiento.puml) | Construido (umbral 0,25 y búsqueda híbrida de rednexus-matching v1) |
 | 11 | Estados de la solicitud y del candidato | [11-estados.puml](diagramas/11-estados.puml) | Construido |
 
 ---

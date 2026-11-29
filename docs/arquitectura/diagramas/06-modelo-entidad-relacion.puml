@@ -29,6 +29,7 @@ entity "User" as user {
   bio : text <color:#b45309>PII</color>
   * tags : text[]
   embedding : vector(768)
+  consentAt : timestamp <color:#2f7d32>LEY 1581</color>
   * createdAt : timestamp
 }
 
@@ -37,7 +38,7 @@ entity "HelpRequest" as req {
   --
   * authorId : uuid <<FK>>
   * text : text <color:#b45309>PII</color>
-  audioPath : text <color:#b91c1c><b>SENS</b></color>
+  audioPath : text (solo el formato; el audio no se guarda)
   area : text
   * topics : text[]
   level : text
@@ -69,16 +70,32 @@ entity "Rating" as rating {
   * createdAt : timestamp
 }
 
+entity "Pqrs" as pqrs {
+  * id : uuid <<PK>>
+  --
+  * number : int <<UK>> (radicado)
+  * authorId : uuid <<FK>>
+  * type : PqrsType
+  * subject : text
+  * description : text <color:#b45309>PII</color>
+  * status : PqrsStatus
+  response : text
+  respondedAt : timestamp
+  * createdAt : timestamp
+}
+
 user ||--o{ req : "publica"
 req ||--o{ match : "genera\n(máx. 3)"
 user ||-left-o{ match : "es candidato"
 req ||-right-o| rating : "recibe\n(máx. 1)"
 user ||--o{ rating : "otorga"
 user ||--o{ rating : "recibe"
+user ||--o{ pqrs : "radica"
 
 legend bottom
   <b>Atributos:</b> ● obligatorio · PK clave primaria · FK clave foránea · UK único
-  <color:#b45309>PII</color> dato personal (Ley 1581 de 2012) · <color:#b91c1c><b>SENS</b></color> credencial o dato sensible
+  <color:#b45309>PII</color> dato personal (Ley 1581 de 2012) · <color:#b91c1c><b>SENS</b></color> credencial o dato sensible · <color:#2f7d32>LEY 1581</color> fecha de la autorización
+  Las notas de voz se transcriben dentro del trabajo y se descartan: el audio no se guarda
   <b>Cardinalidad:</b> barra doble = exactamente uno · círculo y pata de gallo = cero o muchos · círculo y barra = cero o uno
 endlegend
 @enduml
