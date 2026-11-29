@@ -83,10 +83,11 @@ Tabla: Formas de ejecutar RedNexus
 | Evaluar sin compilar ni descargar modelos | `docker compose -f compose.yaml -f compose.ghcr.yaml up -d` | Aplicación en http://localhost:8088 con IA de respaldo |
 | Evaluar con IA real | Lo anterior con `cp ia.env.example .env` y Ollama | Emparejamiento con `qwen2.5:3b` y `paraphrase-multilingual` |
 | Demo completa en el equipo del líder | `bash scripts/demo-local.sh` (opción `--tunel` para una URL pública temporal) | IA, voz y asistente reales con las imágenes firmadas |
+| Demo con un nodo de IA remoto (sustentación) | El mismo compose con `OLLAMA_URL` apuntando al nodo por Tailscale | Ollama y Open WebUI en un PC con GPU RTX 4050; la voz se transcribe en el Mac |
 | Probar código sin publicar | `docker compose up -d --build` | Imágenes construidas desde los repositorios hermanos |
 | Kubernetes local | `bash scripts/k8s-up.sh` o `bash scripts/k8s-up.sh minikube` | Aplicación en http://localhost:8080 |
 | Demo GitOps | `bash scripts/gitops-up.sh` | Argo CD, Kyverno y Sealed Secrets; aplicación en http://localhost:8090 |
-Nota: Elaboración propia. Los dos primeros niveles se probaron desde un clon limpio el 24/11/2026 y son los que sigue el video de instalación.
+Nota: Elaboración propia. Los dos primeros niveles se probaron desde un clon limpio el 24/11/2026 y son los que sigue el video de instalación. El 29/11/2026 la demo con el nodo remoto emparejó una nota de voz en 7 s y el asistente respondió en 12 s.
 
 ## 5.6 Integración y entrega continuas
 
