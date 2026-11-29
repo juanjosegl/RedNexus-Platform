@@ -21,7 +21,7 @@ Boundary(rn, "RedNexus", "sistema") {
   ContainerQueue(redis, "Cola de trabajos", "Redis 7", "Trabajos de BullMQ con 3 reintentos y backoff")
 }
 
-System_Ext(ollama, "Ollama", "En el equipo anfitrión: qwen2.5:3b y paraphrase-multilingual")
+System_Ext(ollama, "Ollama", "En el equipo anfitrión o en un nodo con GPU (Tailscale): qwen2.5:3b y paraphrase-multilingual")
 System_Ext(whisper, "whisper.cpp", "En el equipo anfitrión: voz a texto (ggml-base); el audio no se guarda")
 System_Ext(owui, "Open WebUI", "Modelo asistente-rednexus con RAG (8 documentos, fragmentos de 400/60)")
 System_Ext(otel, "Observabilidad", "OpenTelemetry → Grafana, Tempo y Prometheus (opcional)")

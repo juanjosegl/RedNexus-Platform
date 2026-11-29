@@ -75,7 +75,7 @@ Nota: Elaboración propia con C4-PlantUML.
 En el nivel de contenedores, la aplicación web (Vue 3 servida por Nginx) reenvía `/api` a la API (NestJS con Prisma); la API registra las solicitudes en PostgreSQL con pgvector y encola los trabajos en Redis; un *worker* consume la cola, transcribe, clasifica, genera *embeddings*, empareja y explica. La API y el *worker* se construyen con **la misma imagen** y distinto comando de arranque, que también ejecuta las migraciones.
 
 ![Diagrama de contenedores (C4, nivel 2)](docs/arquitectura/img/02-c4-contenedores.png)
-Nota: Elaboración propia. Ollama, whisper.cpp y Open WebUI corren fuera de los contenedores para aprovechar la GPU del equipo anfitrión; la observabilidad es opcional.
+Nota: Elaboración propia. Ollama, whisper.cpp y Open WebUI corren fuera de los contenedores para aprovechar la GPU del equipo anfitrión; en la demo de la sustentación, Ollama y Open WebUI corren en un nodo con GPU conectado por Tailscale. La observabilidad es opcional.
 
 ![Diagrama de componentes de la API y del worker (C4, nivel 3)](docs/arquitectura/img/03-c4-componentes.png)
 Nota: Elaboración propia. Los componentes corresponden a los módulos de NestJS del repositorio RedNexus-Backend: auth, users, help-requests, matching, ratings, ai, queue, support, pqrs, stats y health.

@@ -24,7 +24,7 @@ Boundary(apic, "API", "contenedor NestJS") {
 Boundary(workc, "Worker de IA", "contenedor NestJS sin HTTP") {
   Component(proc, "AiProcessor", "WorkerHost", "Concurrencia 2; al arrancar reencola lo pendiente")
   Component(msvc, "MatchingService", "Servicio", "Búsqueda semántica con respaldo por etiquetas; guarda el top 3")
-  Component(rank, "ranking", "Función", "80 % similitud + 20 % calificación; umbral mínimo 0,15")
+  Component(rank, "ranking", "Función", "80 % similitud híbrida (0,6 embedding + 0,4 palabras) + 20 % calificación; umbral 0,25")
   Component(prov, "AiProvider", "Interfaz", "OllamaProvider o MockAiProvider según AI_PROVIDER")
   Component(prisma2, "PrismaService", "Prisma 7", "Acceso a datos y SQL de pgvector")
 }
